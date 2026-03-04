@@ -1,0 +1,15 @@
+[workspace]
+members = [
+    "ast",
+    "tyast",
+    "tychk",
+]
+
+[package]
+name = "constraint-type-inference"
+version = "0.1.0"
+edition = "2024"
+
+
+[dependencies]
+ast = { version = "0.1.0", path = "ast" }
